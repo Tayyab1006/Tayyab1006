@@ -1,5 +1,6 @@
+<h1 align="center">Tayyab Mahmood</h1>
+<h3 align="center">Full Stack Developer | AI Automation Engineer | Open Source Enthusiast</h3>
 
- 🌱 I’m currently learning AI Automation and AI Engineering
  
  💬 Ask me about my Workflow
  
